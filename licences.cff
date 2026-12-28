@@ -48,16 +48,16 @@ references:
     repository-code: "https://github.com/V-Sekai-fire/contract-ggml-rd-guest"
     license: MIT
   - type: software
-    title: "contract-guest-common-guest"
+    title: "contract-common-guest"
     authors:
       - name: "V-Sekai-fire"
-    repository-code: "https://github.com/V-Sekai-fire/contract-guest-common-guest"
+    repository-code: "https://github.com/V-Sekai-fire/contract-common-guest"
     license: MIT
   - type: software
-    title: "contract-guest-runtime"
+    title: "contract-runtime-guest"
     authors:
       - name: "V-Sekai-fire"
-    repository-code: "https://github.com/V-Sekai-fire/contract-guest-runtime"
+    repository-code: "https://github.com/V-Sekai-fire/contract-runtime-guest"
     license: MIT
   - type: software
     title: "contract-manifest-fabric"
